@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prakash J — System Administrator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="topbar">
+  <div class="topbar-inner">
+    <span class="prompt"><span class="user">prakash</span>@<span class="path">veryx</span>:~$</span>
+    <div class="topnav">
+      <a href="#about">about</a><a href="#skills">skills</a><a href="#experience">experience</a>
+      <a href="#projects">projects</a><a href="#contact">contact</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<section class="hero">
+  <h1>Prakash J<span class="cursor"></span></h1>
+  <div class="role">Junior System Administrator — Linux · Windows · VMware · moving into Cloud &amp; DevOps</div>
+  <div class="loc">Chennai, Tamil Nadu, India</div>
+  <div class="cta-row">
+    <a class="btn primary" href="#projects">View my work</a>
+    <a class="btn" href="#resume">Download resume</a>
+    <a class="btn" href="#contact">Contact me</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="cmd"><span class="user" style="color:var(--cyan)">$</span> cat about.md</div>
+  <h2>About</h2>
+  <p style="margin-top:10px">I keep infrastructure running: Windows and Linux servers, VMware environments, endpoints, and the network connections between them. Since September 2024 I've worked as a Junior System Administrator at Veryx Technologies, after a year-long System Administrator internship there from August 2023. My day-to-day is troubleshooting — certificates that expire, services that stop, storage that fills up — and I'm building toward Cloud and DevOps work on top of that foundation.</p>
+</section>
+
+<section id="skills">
+  <div class="cmd">$ ls skills/</div>
+  <h2>Technical skills</h2>
+  <div class="skill-grid">
+    <div class="skill-cat"><h3>operating-systems/</h3><ul><li>Linux (Ubuntu, CentOS)</li><li>Windows Server</li></ul></div>
+    <div class="skill-cat"><h3>virtualization/</h3><ul><li>VMware ESXi</li><li>vCenter</li><li>Hyper-V</li></ul></div>
+    <div class="skill-cat"><h3>networking/</h3><ul><li>VPN</li><li>DNS · DHCP</li><li>TCP/IP troubleshooting</li></ul></div>
+    <div class="skill-cat"><h3>security/</h3><ul><li>Sophos</li><li>Endpoint security</li></ul></div>
+    <div class="skill-cat"><h3>devops/</h3><ul><li>Git</li><li>Bash</li><li>Docker (learning)</li></ul></div>
+    <div class="skill-cat"><h3>monitoring/</h3><ul><li>Action1</li><li>Cloudmon</li></ul></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="cmd">$ tail -f experience.log</div>
+  <h2>Experience</h2>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="when">SEP 2024 — PRESENT</div>
+      <h3>Junior System Administrator</h3>
+      <div class="org">Veryx Technologies Inc.</div>
+      <ul>
+        <li>Administer and troubleshoot Windows and Linux systems</li>
+        <li>Manage VMware ESXi and vCenter environments</li>
+        <li>Resolve server and infrastructure incidents</li>
+        <li>Handle endpoint management and security administration</li>
+        <li>Troubleshoot VPN and network connectivity issues</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="when">AUG 2023 — AUG 2024</div>
+      <h3>System Administrator Intern</h3>
+      <div class="org">Veryx Technologies Inc.</div>
+      <ul>
+        <li>Supported day-to-day system administration tasks</li>
+        <li>Learned production infrastructure operations hands-on</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="cmd">$ ls projects/ -la</div>
+  <h2>Infrastructure troubleshooting</h2>
+
+  <div class="proj">
+    <h3>vCenter Certificate Recovery</h3>
+    <div class="row"><span class="label">problem</span>Expired MACHINE_SSL_CERT broke vCenter services.</div>
+    <div class="row"><span class="label">approach</span>Analyzed vpxd.log, checked certificate stores, identified the expiry.</div>
+    <div class="row"><span class="label">result</span>Certificate replaced and vCenter services restored.</div>
+    <div class="tech"><span class="tag">vCenter</span><span class="tag">SSL</span><span class="tag">Log analysis</span></div>
+  </div>
+
+  <div class="proj">
+    <h3>VCSA Storage Expansion</h3>
+    <div class="row"><span class="label">problem</span>vCenter Server Appliance running low on disk space.</div>
+    <div class="row"><span class="label">approach</span>Identified the constrained partition and expanded storage without downtime.</div>
+    <div class="row"><span class="label">result</span>Appliance stabilized, monitoring added to catch it earlier next time.</div>
+    <div class="tech"><span class="tag">VCSA</span><span class="tag">Storage</span></div>
+  </div>
+
+  <div class="proj">
+    <h3>Endpoint &amp; Security Administration</h3>
+    <div class="row"><span class="label">problem</span>Fleet-wide visibility needed across endpoints and security posture.</div>
+    <div class="row"><span class="label">approach</span>Managed devices via Action1, enforced policy through Sophos.</div>
+    <div class="row"><span class="label">result</span>Consistent patching and endpoint security across the environment.</div>
+    <div class="tech"><span class="tag">Action1</span><span class="tag">Sophos</span></div>
+  </div>
+
+  <div class="proj">
+    <h3>VPN &amp; Network Troubleshooting</h3>
+    <div class="row"><span class="label">problem</span>Intermittent connectivity issues affecting remote access.</div>
+    <div class="row"><span class="label">approach</span>Traced the path through VPN, DNS and DHCP configuration.</div>
+    <div class="row"><span class="label">result</span>Root cause fixed, connectivity restored for affected users.</div>
+    <div class="tech"><span class="tag">VPN</span><span class="tag">DNS</span><span class="tag">DHCP</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="cmd">$ tree linux-automation/</div>
+  <h2>Linux &amp; automation</h2>
+  <pre class="tree">linux-automation
+├── <span class="hi">user-management/</span>
+├── <span class="hi">disk-and-storage/</span>
+├── <span class="hi">systemd-and-services/</span>
+├── <span class="hi">networking/</span>
+├── <span class="hi">logs-and-troubleshooting/</span>
+├── <span class="hi">ssh/</span>
+└── <span class="hi">bash-automation/</span></pre>
+  <p style="margin-top:14px">Scripts and notes live on <a href="#" id="ghlink2">GitHub</a> — add your repo link to make this active.</p>
+</section>
+
+<section id="resume">
+  <div class="cmd">$ git log --oneline certifications.md</div>
+  <h2>Certifications &amp; education</h2>
+  <ul class="cert-list">
+    <li>Add your degree here</li>
+    <li>Add completed certifications here (VMware / Azure / AWS / Linux)</li>
+  </ul>
+  <div class="cta-row">
+    <a class="btn primary" href="#">Download resume (PDF)</a>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="cmd">$ mail --compose</div>
+  <h2>Contact</h2>
+  <div class="contact-links">
+    <a href="#"><span class="k">linkedin</span>linkedin.com/in/your-handle</a>
+    <a href="#" id="ghlink1"><span class="k">github</span>github.com/your-handle</a>
+    <a href="#"><span class="k">email</span>you@example.com</a>
+    <span class="muted"><span class="k">location</span>Chennai, Tamil Nadu, India</span>
+  </div>
+</section>
+
+</main>
+
+<footer>Prakash J — built with a terminal in mind.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
